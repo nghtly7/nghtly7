@@ -1,4 +1,4 @@
-# Hi, I'm Davide Martini 👋
+ Davide Martini
 
 📍 Verona province, Italy
 
